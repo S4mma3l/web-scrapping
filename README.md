@@ -63,18 +63,21 @@ beautifulsoup4
 lxml
 python-dotenv
 google-generativeai
+```
+
 
 Luego, abre una terminal en esa carpeta y ejecuta:
 Bash
-
+```bash
 pip install -r requirements.txt
-
+```
 3. Crea tu Archivo de Configuración (.env)
 
 En la misma carpeta, crea un archivo llamado .env y añade tu clave de API de Gemini y el User-Agent que desees.
 Fragmento de código
 
 # Clave de API para el servicio de Google Gemini (Obtenla en [https://aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey))
+
 GOOGLE_API_KEY="TU_API_KEY_AQUI"
 
 # User-Agent que el scraper usará para identificarse. Es buena práctica simular un navegador real.
@@ -84,7 +87,7 @@ USER_AGENT="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 
 Crea un archivo llamado common_dirs.txt y llénalo con los nombres de directorios que quieras probar. Empieza con una lista básica como esta:
 Plaintext
-
+```txt
 admin
 login
 api
@@ -97,7 +100,7 @@ portal
 intranet
 assets
 private
-
+```
 ya existen 3 archivos obtenidos de seclists
 
 ▶️ Cómo Usarlo
@@ -107,9 +110,10 @@ La herramienta se ejecuta de forma interactiva desde la terminal.
     Abre una terminal en la carpeta del proyecto.
 
     Ejecuta el siguiente comando:
-    Bash
+   
 
     python osint_suite_v5.py
+   
 
     El script te pedirá dos cosas:
 
