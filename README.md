@@ -20,7 +20,7 @@ El objetivo es descubrir y auditar la información expuesta en un sitio web, ya 
 Esta suite integra varias capas de análisis en un único flujo de trabajo orquestado:
 
 * **Fuerza Bruta de Directorios:** Utiliza una *wordlist* personalizable para descubrir directorios y subdirectorios no enlazados públicamente, similar a herramientas como DirB o Gobuster.
-* **Análisis Semántico con IA:** Emplea el modelo **Gemini 1.5 Flash** para "entender" el contenido de cada página, yendo mucho más allá de la simple extracción de etiquetas HTML.
+* **Análisis Semántico con IA:** Emplea el modelo **gemini-2.0-flash** para "entender" el contenido de cada página, yendo mucho más allá de la simple extracción de etiquetas HTML.
 * **Detección de Información Personal (PII):** El módulo de IA está entrenado para identificar y extraer nombres completos, direcciones de correo electrónico y números de teléfono expuestos en el texto.
 * **Descubrimiento de Documentos Sensibles:** Localiza y cataloga enlaces directos a archivos que podrían contener información valiosa o sensible, como:
     * `.pdf` (Informes, manuales)

@@ -84,7 +84,7 @@ def analyze_page_with_gemini(html_content: str, url: str) -> dict:
     
     try:
         genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-1.5-flash')
+        model = genai.GenerativeModel('gemini-2.0-flash')
         
         prompt = f"""
         Actúa como un sistema de análisis de contenido multifacético. Analiza el HTML de {url} y extrae la siguiente información estructurada en un único objeto JSON.
