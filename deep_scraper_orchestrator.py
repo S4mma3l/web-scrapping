@@ -146,7 +146,7 @@ def main():
         return
 
     file_prefix = get_safe_filename_from_url(start_url)
-    output_dir = f"Auditoria_{file_prefix}"
+    output_dir = os.path.join("Datos", f"Auditoria_{file_prefix}")
 
     if not os.path.exists(output_dir):
         os.makedirs(output_dir)
